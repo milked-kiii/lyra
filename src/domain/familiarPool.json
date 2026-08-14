@@ -1,0 +1,2763 @@
+{
+  "playlist": {
+    "id": "7268878558309728290",
+    "title": "zzcczzzz喜欢的音乐",
+    "owner": "zzcczzzz",
+    "sourceUrl": "https://www.qishui.com/share/playlist?playlist_id=7268878558309728290&sec_sharer_id=MS4wLjABAAAAM-E1ZD8tutVzktk39svTV01F9BaEW4Q5v9F1Sj8kAiC7lbs44wkxROGlh808kPlL&hybrid_sdk_version=bullet&auto_play_bgm=1&share_platform=wechat",
+    "importedAt": "2026-05-19"
+  },
+  "summary": {
+    "trackCount": 102,
+    "languageBreakdown": {
+      "zh": 79,
+      "en": 22,
+      "es": 1
+    },
+    "topArtists": [
+      {
+        "name": "林俊杰",
+        "count": 18
+      },
+      {
+        "name": "Sabrina Carpenter",
+        "count": 3
+      },
+      {
+        "name": "Alan Walker",
+        "count": 3
+      },
+      {
+        "name": "G.E.M. 邓紫棋",
+        "count": 3
+      },
+      {
+        "name": "PPR",
+        "count": 2
+      },
+      {
+        "name": "毛不易",
+        "count": 2
+      },
+      {
+        "name": "蒋雪儿Snow.J",
+        "count": 2
+      },
+      {
+        "name": "姜小小",
+        "count": 1
+      },
+      {
+        "name": "书念",
+        "count": 1
+      },
+      {
+        "name": "不是花火呀",
+        "count": 1
+      },
+      {
+        "name": "叶澜音",
+        "count": 1
+      },
+      {
+        "name": "想吃雪糕",
+        "count": 1
+      }
+    ],
+    "topStyles": [
+      {
+        "name": "pop",
+        "count": 82
+      },
+      {
+        "name": "mandopop",
+        "count": 74
+      },
+      {
+        "name": "indie-pop",
+        "count": 19
+      },
+      {
+        "name": "folk-pop",
+        "count": 7
+      },
+      {
+        "name": "dance-pop",
+        "count": 5
+      },
+      {
+        "name": "hip-hop",
+        "count": 5
+      },
+      {
+        "name": "rnb",
+        "count": 4
+      },
+      {
+        "name": "soul",
+        "count": 4
+      },
+      {
+        "name": "electronic",
+        "count": 2
+      },
+      {
+        "name": "ambient-pop",
+        "count": 1
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "id": "qishui-familiar-001",
+      "rank": 1,
+      "qishuiTrackId": "7409943692154816531",
+      "title": "牵丝戏(你憔悴 我替你明媚)",
+      "artist": "姜小小, 书念",
+      "album": "牵丝戏",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 99,
+      "durationMs": 208699,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E7%89%B5%E4%B8%9D%E6%88%8F(%E4%BD%A0%E6%86%94%E6%82%B4%20%E6%88%91%E6%9B%BF%E4%BD%A0%E6%98%8E%E5%AA%9A)%20%E5%A7%9C%E5%B0%8F%E5%B0%8F%20%E4%B9%A6%E5%BF%B5",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-002",
+      "rank": 2,
+      "qishuiTrackId": "7226052340342589451",
+      "title": "年轮",
+      "artist": "不是花火呀",
+      "album": "年轮",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 99,
+      "durationMs": 270857,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%B9%B4%E8%BD%AE%20%E4%B8%8D%E6%98%AF%E8%8A%B1%E7%81%AB%E5%91%80",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-003",
+      "rank": 3,
+      "qishuiTrackId": "7485621190197512232",
+      "title": "想你时风起（Cover 单依纯）",
+      "artist": "叶澜音",
+      "album": "想你时风起",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 99,
+      "durationMs": 282128,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E6%83%B3%E4%BD%A0%E6%97%B6%E9%A3%8E%E8%B5%B7%EF%BC%88Cover%20%E5%8D%95%E4%BE%9D%E7%BA%AF%EF%BC%89%20%E5%8F%B6%E6%BE%9C%E9%9F%B3",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-004",
+      "rank": 4,
+      "qishuiTrackId": "7637385156219111430",
+      "title": "想自由",
+      "artist": "想吃雪糕",
+      "album": "想自由",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 99,
+      "durationMs": 188496,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E6%83%B3%E8%87%AA%E7%94%B1%20%E6%83%B3%E5%90%83%E9%9B%AA%E7%B3%95",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-005",
+      "rank": 5,
+      "qishuiTrackId": "7401038373877942309",
+      "title": "此间既霞",
+      "artist": "汪居北, LvJam橙",
+      "album": "此间既霞",
+      "language": "zh",
+      "genre": "Chinese Style",
+      "styles": [
+        "folk-pop",
+        "mandopop"
+      ],
+      "moods": [
+        "late-night",
+        "warm",
+        "soft"
+      ],
+      "energy": 42,
+      "familiarity": 99,
+      "durationMs": 199322,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E6%AD%A4%E9%97%B4%E6%97%A2%E9%9C%9E%20%E6%B1%AA%E5%B1%85%E5%8C%97%20LvJam%E6%A9%99",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-006",
+      "rank": 6,
+      "qishuiTrackId": "7628154609945397291",
+      "title": "不怕（小羊咩咩 Remix）",
+      "artist": "小羊咩咩",
+      "album": "不怕",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "dance-pop",
+        "mandopop"
+      ],
+      "moods": [
+        "motion",
+        "fresh",
+        "playful"
+      ],
+      "energy": 70,
+      "familiarity": 99,
+      "durationMs": 152664,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E4%B8%8D%E6%80%95%EF%BC%88%E5%B0%8F%E7%BE%8A%E5%92%A9%E5%92%A9%20Remix%EF%BC%89%20%E5%B0%8F%E7%BE%8A%E5%92%A9%E5%92%A9",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-007",
+      "rank": 7,
+      "qishuiTrackId": "7636072144963717130",
+      "title": "兰亭序（emo）（马慧 Remix）",
+      "artist": "马慧",
+      "album": "兰亭序（emo）",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "dance-pop",
+        "mandopop"
+      ],
+      "moods": [
+        "motion",
+        "fresh",
+        "playful"
+      ],
+      "energy": 70,
+      "familiarity": 99,
+      "durationMs": 284920,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%85%B0%E4%BA%AD%E5%BA%8F%EF%BC%88emo%EF%BC%89%EF%BC%88%E9%A9%AC%E6%85%A7%20Remix%EF%BC%89%20%E9%A9%AC%E6%85%A7",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-008",
+      "rank": 8,
+      "qishuiTrackId": "7374763235734964225",
+      "title": "游山恋",
+      "artist": "韩晴, 崔天琪",
+      "album": "游山恋",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 99,
+      "durationMs": 215294,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E6%B8%B8%E5%B1%B1%E6%81%8B%20%E9%9F%A9%E6%99%B4%20%E5%B4%94%E5%A4%A9%E7%90%AA",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-009",
+      "rank": 9,
+      "qishuiTrackId": "7589178852040362000",
+      "title": "一半一半",
+      "artist": "Top Barry, INDEcompany",
+      "album": "一半一半",
+      "language": "zh",
+      "genre": "Hip Hop/Rap",
+      "styles": [
+        "hip-hop",
+        "mandopop"
+      ],
+      "moods": [
+        "motion",
+        "fresh",
+        "playful"
+      ],
+      "energy": 74,
+      "familiarity": 99,
+      "durationMs": 235286,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E4%B8%80%E5%8D%8A%E4%B8%80%E5%8D%8A%20Top%20Barry%20INDEcompany",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-010",
+      "rank": 10,
+      "qishuiTrackId": "7329463254983444482",
+      "title": "哪里都是你・2024",
+      "artist": "队长",
+      "album": "行至此地2023-2024",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 99,
+      "durationMs": 293246,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%93%AA%E9%87%8C%E9%83%BD%E6%98%AF%E4%BD%A0%E3%83%BB2024%20%E9%98%9F%E9%95%BF",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-011",
+      "rank": 11,
+      "qishuiTrackId": "7517197959471384615",
+      "title": "Bleeding love x Baby",
+      "artist": "BA不舍",
+      "album": "Nobody",
+      "language": "en",
+      "genre": "Pop",
+      "styles": [
+        "pop",
+        "indie-pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 99,
+      "durationMs": 216005,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=Bleeding%20love%20x%20Baby%20BA%E4%B8%8D%E8%88%8D",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-012",
+      "rank": 12,
+      "qishuiTrackId": "7619233090695268388",
+      "title": "Proof Beat",
+      "artist": "Moonphase, pocorit",
+      "album": "Proof Beat",
+      "language": "en",
+      "genre": "Pop",
+      "styles": [
+        "pop",
+        "indie-pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 99,
+      "durationMs": 91245,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=Proof%20Beat%20Moonphase%20pocorit",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-013",
+      "rank": 13,
+      "qishuiTrackId": "7608179677581215770",
+      "title": "你不知道的事（Cover 王力宏）",
+      "artist": "写给遇见",
+      "album": "你不知道的事",
+      "language": "zh",
+      "genre": "R&B/Soul",
+      "styles": [
+        "rnb",
+        "soul"
+      ],
+      "moods": [
+        "warm",
+        "soft",
+        "fresh"
+      ],
+      "energy": 46,
+      "familiarity": 98,
+      "durationMs": 173640,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E4%BD%A0%E4%B8%8D%E7%9F%A5%E9%81%93%E7%9A%84%E4%BA%8B%EF%BC%88Cover%20%E7%8E%8B%E5%8A%9B%E5%AE%8F%EF%BC%89%20%E5%86%99%E7%BB%99%E9%81%87%E8%A7%81",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-014",
+      "rank": 14,
+      "qishuiTrackId": "7575414145210976272",
+      "title": "真英雄（女英雄）",
+      "artist": "蓝色纽扣",
+      "album": "真英雄（女英雄）",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 98,
+      "durationMs": 246160,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E7%9C%9F%E8%8B%B1%E9%9B%84%EF%BC%88%E5%A5%B3%E8%8B%B1%E9%9B%84%EF%BC%89%20%E8%93%9D%E8%89%B2%E7%BA%BD%E6%89%A3",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-015",
+      "rank": 15,
+      "qishuiTrackId": "7626682492226865188",
+      "title": "Scared 2 Be Lonely beat",
+      "artist": "PPR",
+      "album": "Scared 2 be lonely beat（当真爱降临rap）",
+      "language": "en",
+      "genre": "Hip Hop/Rap",
+      "styles": [
+        "hip-hop",
+        "pop"
+      ],
+      "moods": [
+        "motion",
+        "fresh",
+        "playful"
+      ],
+      "energy": 74,
+      "familiarity": 98,
+      "durationMs": 237940,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=Scared%202%20Be%20Lonely%20beat%20PPR",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-016",
+      "rank": 16,
+      "qishuiTrackId": "7387570909348890665",
+      "title": "无情画",
+      "artist": "沧海明灯谁为剑",
+      "album": "无情画",
+      "language": "zh",
+      "genre": "Others",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 58,
+      "familiarity": 98,
+      "durationMs": 118724,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E6%97%A0%E6%83%85%E7%94%BB%20%E6%B2%A7%E6%B5%B7%E6%98%8E%E7%81%AF%E8%B0%81%E4%B8%BA%E5%89%91",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-017",
+      "rank": 17,
+      "qishuiTrackId": "7360998637038602241",
+      "title": "无情画（1.1x)",
+      "artist": "王唯旖",
+      "album": "无情画（1.1x)",
+      "language": "zh",
+      "genre": "Chinese Style",
+      "styles": [
+        "folk-pop",
+        "mandopop"
+      ],
+      "moods": [
+        "late-night",
+        "warm",
+        "soft"
+      ],
+      "energy": 42,
+      "familiarity": 98,
+      "durationMs": 232060,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E6%97%A0%E6%83%85%E7%94%BB%EF%BC%881.1x)%20%E7%8E%8B%E5%94%AF%E6%97%96",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-018",
+      "rank": 18,
+      "qishuiTrackId": "7607026727022856226",
+      "title": "Scared 2 be lonely beat（当真爱降临）",
+      "artist": "Yn1jasper",
+      "album": "Scared 2 be lonely beat（当真爱降临）",
+      "language": "en",
+      "genre": "Hip Hop/Rap",
+      "styles": [
+        "hip-hop",
+        "pop"
+      ],
+      "moods": [
+        "motion",
+        "fresh",
+        "playful"
+      ],
+      "energy": 74,
+      "familiarity": 98,
+      "durationMs": 164635,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=Scared%202%20be%20lonely%20beat%EF%BC%88%E5%BD%93%E7%9C%9F%E7%88%B1%E9%99%8D%E4%B8%B4%EF%BC%89%20Yn1jasper",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-019",
+      "rank": 19,
+      "qishuiTrackId": "7618202522130663441",
+      "title": "就忘了吧",
+      "artist": "1K",
+      "album": "就忘了吧",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 98,
+      "durationMs": 203221,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%B0%B1%E5%BF%98%E4%BA%86%E5%90%A7%201K",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-020",
+      "rank": 20,
+      "qishuiTrackId": "7604349744644524072",
+      "title": "慢慢（Cover 陈卓璇）",
+      "artist": "多喝热水",
+      "album": "慢慢",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 98,
+      "durationMs": 184920,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E6%85%A2%E6%85%A2%EF%BC%88Cover%20%E9%99%88%E5%8D%93%E7%92%87%EF%BC%89%20%E5%A4%9A%E5%96%9D%E7%83%AD%E6%B0%B4",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-021",
+      "rank": 21,
+      "qishuiTrackId": "7579193435900381235",
+      "title": "落地签 (live）",
+      "artist": "无名之海",
+      "album": "落地签 (live）",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 98,
+      "durationMs": 231438,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E8%90%BD%E5%9C%B0%E7%AD%BE%20(live%EF%BC%89%20%E6%97%A0%E5%90%8D%E4%B9%8B%E6%B5%B7",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-022",
+      "rank": 22,
+      "qishuiTrackId": "7160678491200669733",
+      "title": "寂寞烟火（Cover 朱婧汐JING）",
+      "artist": "马丹",
+      "album": "寂寞烟火（Cover 朱婧汐JING）",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 98,
+      "durationMs": 246000,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%AF%82%E5%AF%9E%E7%83%9F%E7%81%AB%EF%BC%88Cover%20%E6%9C%B1%E5%A9%A7%E6%B1%90JING%EF%BC%89%20%E9%A9%AC%E4%B8%B9",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-023",
+      "rank": 23,
+      "qishuiTrackId": "7592128372325845018",
+      "title": "几分之几（氛围r&b）（Cover 卢广仲）",
+      "artist": "PPR",
+      "album": "几分之几（氛围r&b）",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 98,
+      "durationMs": 164136,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%87%A0%E5%88%86%E4%B9%8B%E5%87%A0%EF%BC%88%E6%B0%9B%E5%9B%B4r%26b%EF%BC%89%EF%BC%88Cover%20%E5%8D%A2%E5%B9%BF%E4%BB%B2%EF%BC%89%20PPR",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-024",
+      "rank": 24,
+      "qishuiTrackId": "7605518569942108161",
+      "title": "一程山路（Live）",
+      "artist": "毛不易",
+      "album": "小王Live",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 98,
+      "durationMs": 216564,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E4%B8%80%E7%A8%8B%E5%B1%B1%E8%B7%AF%EF%BC%88Live%EF%BC%89%20%E6%AF%9B%E4%B8%8D%E6%98%93",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-025",
+      "rank": 25,
+      "qishuiTrackId": "7577352952622909441",
+      "title": "游山恋",
+      "artist": "浅影阿",
+      "album": "游山恋",
+      "language": "zh",
+      "genre": "Chinese Style",
+      "styles": [
+        "folk-pop",
+        "mandopop"
+      ],
+      "moods": [
+        "late-night",
+        "warm",
+        "soft"
+      ],
+      "energy": 42,
+      "familiarity": 98,
+      "durationMs": 206346,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E6%B8%B8%E5%B1%B1%E6%81%8B%20%E6%B5%85%E5%BD%B1%E9%98%BF",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-026",
+      "rank": 26,
+      "qishuiTrackId": "7494838396331935770",
+      "title": "冷夜",
+      "artist": "陈默之",
+      "album": "冷夜",
+      "language": "zh",
+      "genre": "Chinese Style",
+      "styles": [
+        "folk-pop",
+        "mandopop"
+      ],
+      "moods": [
+        "late-night",
+        "warm",
+        "soft"
+      ],
+      "energy": 42,
+      "familiarity": 98,
+      "durationMs": 247273,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%86%B7%E5%A4%9C%20%E9%99%88%E9%BB%98%E4%B9%8B",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-027",
+      "rank": 27,
+      "qishuiTrackId": "7524219727608416275",
+      "title": "我们的明天",
+      "artist": "cici_",
+      "album": "我们的明天",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 98,
+      "durationMs": 181185,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E6%88%91%E4%BB%AC%E7%9A%84%E6%98%8E%E5%A4%A9%20cici_",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-028",
+      "rank": 28,
+      "qishuiTrackId": "7532162179707160577",
+      "title": "良日吉时",
+      "artist": "三瑶酱sayo",
+      "album": "良日吉时",
+      "language": "zh",
+      "genre": "Chinese Style",
+      "styles": [
+        "folk-pop",
+        "mandopop"
+      ],
+      "moods": [
+        "late-night",
+        "warm",
+        "soft"
+      ],
+      "energy": 42,
+      "familiarity": 98,
+      "durationMs": 168520,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E8%89%AF%E6%97%A5%E5%90%89%E6%97%B6%20%E4%B8%89%E7%91%B6%E9%85%B1sayo",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-029",
+      "rank": 29,
+      "qishuiTrackId": "7216273750998648833",
+      "title": "伶人",
+      "artist": "赵钶, 张弛",
+      "album": "伶人",
+      "language": "zh",
+      "genre": "Chinese Style",
+      "styles": [
+        "folk-pop",
+        "mandopop"
+      ],
+      "moods": [
+        "late-night",
+        "warm",
+        "soft"
+      ],
+      "energy": 42,
+      "familiarity": 98,
+      "durationMs": 277399,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E4%BC%B6%E4%BA%BA%20%E8%B5%B5%E9%92%B6%20%E5%BC%A0%E5%BC%9B",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-030",
+      "rank": 30,
+      "qishuiTrackId": "7565578874056460323",
+      "title": "最好的我",
+      "artist": "徐健铭, 高睿",
+      "album": "最好的我",
+      "language": "zh",
+      "genre": "Hip Hop/Rap",
+      "styles": [
+        "hip-hop",
+        "mandopop"
+      ],
+      "moods": [
+        "motion",
+        "fresh",
+        "playful"
+      ],
+      "energy": 74,
+      "familiarity": 98,
+      "durationMs": 242206,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%20%E5%BE%90%E5%81%A5%E9%93%AD%20%E9%AB%98%E7%9D%BF",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-031",
+      "rank": 31,
+      "qishuiTrackId": "7600447712975570996",
+      "title": "小情歌(R&B版)（Cover 苏打绿）",
+      "artist": "唐依",
+      "album": "小情歌(R&B版)",
+      "language": "zh",
+      "genre": "R&B/Soul",
+      "styles": [
+        "rnb",
+        "soul"
+      ],
+      "moods": [
+        "warm",
+        "soft",
+        "fresh"
+      ],
+      "energy": 46,
+      "familiarity": 98,
+      "durationMs": 164500,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%B0%8F%E6%83%85%E6%AD%8C(R%26B%E7%89%88)%EF%BC%88Cover%20%E8%8B%8F%E6%89%93%E7%BB%BF%EF%BC%89%20%E5%94%90%E4%BE%9D",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-032",
+      "rank": 32,
+      "qishuiTrackId": "7540580685112084496",
+      "title": "昨夜风今宵月",
+      "artist": "陈卓璇",
+      "album": "昨夜风今宵月",
+      "language": "zh",
+      "genre": "R&B/Soul",
+      "styles": [
+        "rnb",
+        "soul"
+      ],
+      "moods": [
+        "warm",
+        "soft",
+        "fresh"
+      ],
+      "energy": 46,
+      "familiarity": 98,
+      "durationMs": 141261,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E6%98%A8%E5%A4%9C%E9%A3%8E%E4%BB%8A%E5%AE%B5%E6%9C%88%20%E9%99%88%E5%8D%93%E7%92%87",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-033",
+      "rank": 33,
+      "qishuiTrackId": "7304719759323564095",
+      "title": "落了白",
+      "artist": "蒋雪儿Snow.J",
+      "album": "落了白",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 98,
+      "durationMs": 180822,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E8%90%BD%E4%BA%86%E7%99%BD%20%E8%92%8B%E9%9B%AA%E5%84%BFSnow.J",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-034",
+      "rank": 34,
+      "qishuiTrackId": "7187839599060715521",
+      "title": "烟雨行舟",
+      "artist": "张泽熙",
+      "album": "烟雨行舟",
+      "language": "zh",
+      "genre": "Chinese Style",
+      "styles": [
+        "folk-pop",
+        "mandopop"
+      ],
+      "moods": [
+        "late-night",
+        "warm",
+        "soft"
+      ],
+      "energy": 42,
+      "familiarity": 98,
+      "durationMs": 268203,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E7%83%9F%E9%9B%A8%E8%A1%8C%E8%88%9F%20%E5%BC%A0%E6%B3%BD%E7%86%99",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-035",
+      "rank": 35,
+      "qishuiTrackId": "7589503385657690148",
+      "title": "泪桥 (女生版)（Cover 伍佰）",
+      "artist": "大头钉",
+      "album": "泪桥 (女生版)",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 98,
+      "durationMs": 195024,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E6%B3%AA%E6%A1%A5%20(%E5%A5%B3%E7%94%9F%E7%89%88)%EF%BC%88Cover%20%E4%BC%8D%E4%BD%B0%EF%BC%89%20%E5%A4%A7%E5%A4%B4%E9%92%89",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-036",
+      "rank": 36,
+      "qishuiTrackId": "6927295918676903944",
+      "title": "烟雨行舟",
+      "artist": "喻子珊",
+      "album": "烟雨行舟",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 98,
+      "durationMs": 227463,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E7%83%9F%E9%9B%A8%E8%A1%8C%E8%88%9F%20%E5%96%BB%E5%AD%90%E7%8F%8A",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-037",
+      "rank": 37,
+      "qishuiTrackId": "6703805785161336834",
+      "title": "寂寞烟火",
+      "artist": "朱婧汐Akini Jing",
+      "album": "以梦为马",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 272960,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%AF%82%E5%AF%9E%E7%83%9F%E7%81%AB%20%E6%9C%B1%E5%A9%A7%E6%B1%90Akini%20Jing",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-038",
+      "rank": 38,
+      "qishuiTrackId": "7305844060497053706",
+      "title": "莫问归期",
+      "artist": "蒋雪儿Snow.J",
+      "album": "莫问归期",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 219429,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E8%8E%AB%E9%97%AE%E5%BD%92%E6%9C%9F%20%E8%92%8B%E9%9B%AA%E5%84%BFSnow.J",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-039",
+      "rank": 39,
+      "qishuiTrackId": "7041476484929685505",
+      "title": "Shivers (feat. FEDUK & SLAVA MARLOW)",
+      "artist": "FEDUK, SLAVA MARLOW, Ed Sheeran",
+      "album": "Shivers (feat. FEDUK & SLAVA MARLOW)",
+      "language": "en",
+      "genre": "Pop",
+      "styles": [
+        "pop",
+        "indie-pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 166360,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=Shivers%20(feat.%20FEDUK%20%26%20SLAVA%20MARLOW)%20FEDUK%20SLAVA%20MARLOW%20Ed%20Sheeran",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-040",
+      "rank": 40,
+      "qishuiTrackId": "7562311455992268851",
+      "title": "少年·北京 (Live)",
+      "artist": "刘丰",
+      "album": "国风美少年第一期",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 121511,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%B0%91%E5%B9%B4%C2%B7%E5%8C%97%E4%BA%AC%20(Live)%20%E5%88%98%E4%B8%B0",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-041",
+      "rank": 41,
+      "qishuiTrackId": "7181341997180028930",
+      "title": "相思遥",
+      "artist": "魏玉慧",
+      "album": "相思遥",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 193333,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E7%9B%B8%E6%80%9D%E9%81%A5%20%E9%AD%8F%E7%8E%89%E6%85%A7",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-042",
+      "rank": 42,
+      "qishuiTrackId": "7584479740616165428",
+      "title": "阴天快乐（Cover 陈奕迅）",
+      "artist": "小西门",
+      "album": "阴天快乐",
+      "language": "zh",
+      "genre": "R&B/Soul",
+      "styles": [
+        "rnb",
+        "soul"
+      ],
+      "moods": [
+        "warm",
+        "soft",
+        "fresh"
+      ],
+      "energy": 46,
+      "familiarity": 97,
+      "durationMs": 245424,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E9%98%B4%E5%A4%A9%E5%BF%AB%E4%B9%90%EF%BC%88Cover%20%E9%99%88%E5%A5%95%E8%BF%85%EF%BC%89%20%E5%B0%8F%E8%A5%BF%E9%97%A8",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-043",
+      "rank": 43,
+      "qishuiTrackId": "7211848765169223682",
+      "title": "How Beautiful Life",
+      "artist": "Ferenc Hegedus",
+      "album": "New Age Ambient Beautiful Guitar",
+      "language": "zh",
+      "genre": "Easy Listening",
+      "styles": [
+        "ambient-pop",
+        "indie-pop"
+      ],
+      "moods": [
+        "late-night",
+        "warm",
+        "soft"
+      ],
+      "energy": 34,
+      "familiarity": 97,
+      "durationMs": 261351,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=How%20Beautiful%20Life%20Ferenc%20Hegedus",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-044",
+      "rank": 44,
+      "qishuiTrackId": "7037023466540763137",
+      "title": "光亮（大型纪录片《紫禁城》主题歌）",
+      "artist": "周深",
+      "album": "大型纪录片《紫禁城》主题歌音乐专辑",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 288888,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%85%89%E4%BA%AE%EF%BC%88%E5%A4%A7%E5%9E%8B%E7%BA%AA%E5%BD%95%E7%89%87%E3%80%8A%E7%B4%AB%E7%A6%81%E5%9F%8E%E3%80%8B%E4%B8%BB%E9%A2%98%E6%AD%8C%EF%BC%89%20%E5%91%A8%E6%B7%B1",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-045",
+      "rank": 45,
+      "qishuiTrackId": "7023571797695596546",
+      "title": "银河与星斗",
+      "artist": "yihuik苡慧",
+      "album": "银河与星斗",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 194815,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E9%93%B6%E6%B2%B3%E4%B8%8E%E6%98%9F%E6%96%97%20yihuik%E8%8B%A1%E6%85%A7",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-046",
+      "rank": 46,
+      "qishuiTrackId": "6733283915521329153",
+      "title": "Try Everything",
+      "artist": "Shakira",
+      "album": "Zootopia - Original Motion Picture Soundtrack / Japanese version",
+      "language": "en",
+      "genre": "Pop",
+      "styles": [
+        "pop",
+        "indie-pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 196880,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=Try%20Everything%20Shakira",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-047",
+      "rank": 47,
+      "qishuiTrackId": "7037023463369885698",
+      "title": "在惊涛骇浪里（大型纪录片《紫禁城》主题歌）",
+      "artist": "汪苏泷",
+      "album": "大型纪录片《紫禁城》主题歌音乐专辑",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 224160,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%9C%A8%E6%83%8A%E6%B6%9B%E9%AA%87%E6%B5%AA%E9%87%8C%EF%BC%88%E5%A4%A7%E5%9E%8B%E7%BA%AA%E5%BD%95%E7%89%87%E3%80%8A%E7%B4%AB%E7%A6%81%E5%9F%8E%E3%80%8B%E4%B8%BB%E9%A2%98%E6%AD%8C%EF%BC%89%20%E6%B1%AA%E8%8B%8F%E6%B3%B7",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-048",
+      "rank": 48,
+      "qishuiTrackId": "7536169583977056273",
+      "title": "苏公堤2025（氛围版）",
+      "artist": "黄伊宁",
+      "album": "苏公堤2025（氛围版）",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 172463,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E8%8B%8F%E5%85%AC%E5%A0%A42025%EF%BC%88%E6%B0%9B%E5%9B%B4%E7%89%88%EF%BC%89%20%E9%BB%84%E4%BC%8A%E5%AE%81",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-049",
+      "rank": 49,
+      "qishuiTrackId": "6705009909974435842",
+      "title": "我为你祈祷",
+      "artist": "林俊杰",
+      "album": "我为你祈祷",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 184500,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E6%88%91%E4%B8%BA%E4%BD%A0%E7%A5%88%E7%A5%B7%20%E6%9E%97%E4%BF%8A%E6%9D%B0",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-050",
+      "rank": 50,
+      "qishuiTrackId": "7530948049485580326",
+      "title": "大城小爱（Cover 王力宏）",
+      "artist": "萤闪闪",
+      "album": "大城小爱",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 178720,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%A4%A7%E5%9F%8E%E5%B0%8F%E7%88%B1%EF%BC%88Cover%20%E7%8E%8B%E5%8A%9B%E5%AE%8F%EF%BC%89%20%E8%90%A4%E9%97%AA%E9%97%AA",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-051",
+      "rank": 51,
+      "qishuiTrackId": "7501699361794492433",
+      "title": "千万次想象",
+      "artist": "张杰",
+      "album": "千万次想象",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 244803,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%8D%83%E4%B8%87%E6%AC%A1%E6%83%B3%E8%B1%A1%20%E5%BC%A0%E6%9D%B0",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-052",
+      "rank": 52,
+      "qishuiTrackId": "7552111701476657192",
+      "title": "瞬间的瞬间（鹿临川 Remix）",
+      "artist": "鹿临川",
+      "album": "瞬间的瞬间",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "dance-pop",
+        "mandopop"
+      ],
+      "moods": [
+        "motion",
+        "fresh",
+        "playful"
+      ],
+      "energy": 70,
+      "familiarity": 97,
+      "durationMs": 300480,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E7%9E%AC%E9%97%B4%E7%9A%84%E7%9E%AC%E9%97%B4%EF%BC%88%E9%B9%BF%E4%B8%B4%E5%B7%9D%20Remix%EF%BC%89%20%E9%B9%BF%E4%B8%B4%E5%B7%9D",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-053",
+      "rank": 53,
+      "qishuiTrackId": "7436620866371684353",
+      "title": "跳楼机",
+      "artist": "LBI利比",
+      "album": "跳楼机",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 201699,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E8%B7%B3%E6%A5%BC%E6%9C%BA%20LBI%E5%88%A9%E6%AF%94",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-054",
+      "rank": 54,
+      "qishuiTrackId": "7041177546386098177",
+      "title": "无名的人（电影《雄狮少年》主题曲）",
+      "artist": "毛不易",
+      "album": "无名的人（电影《雄狮少年》主题曲）",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 282216,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E6%97%A0%E5%90%8D%E7%9A%84%E4%BA%BA%EF%BC%88%E7%94%B5%E5%BD%B1%E3%80%8A%E9%9B%84%E7%8B%AE%E5%B0%91%E5%B9%B4%E3%80%8B%E4%B8%BB%E9%A2%98%E6%9B%B2%EF%BC%89%20%E6%AF%9B%E4%B8%8D%E6%98%93",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-055",
+      "rank": 55,
+      "qishuiTrackId": "6726058371264284673",
+      "title": "爱与希望",
+      "artist": "林俊杰, 重庆市青少年宫银杏童声合唱团",
+      "album": "JJ陆",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 223520,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E7%88%B1%E4%B8%8E%E5%B8%8C%E6%9C%9B%20%E6%9E%97%E4%BF%8A%E6%9D%B0%20%E9%87%8D%E5%BA%86%E5%B8%82%E9%9D%92%E5%B0%91%E5%B9%B4%E5%AE%AB%E9%93%B6%E6%9D%8F%E7%AB%A5%E5%A3%B0%E5%90%88%E5%94%B1%E5%9B%A2",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-056",
+      "rank": 56,
+      "qishuiTrackId": "7024123183724759041",
+      "title": "如果可以 (电影\"月老\"主题曲)",
+      "artist": "韦礼安",
+      "album": "如果可以 (电影\"月老\"主题曲)",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 274400,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%A6%82%E6%9E%9C%E5%8F%AF%E4%BB%A5%20(%E7%94%B5%E5%BD%B1%22%E6%9C%88%E8%80%81%22%E4%B8%BB%E9%A2%98%E6%9B%B2)%20%E9%9F%A6%E7%A4%BC%E5%AE%89",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-057",
+      "rank": 57,
+      "qishuiTrackId": "6849428416660244482",
+      "title": "爱笑的眼睛",
+      "artist": "林俊杰",
+      "album": "她说 概念自选辑",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 253623,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E7%88%B1%E7%AC%91%E7%9A%84%E7%9C%BC%E7%9D%9B%20%E6%9E%97%E4%BF%8A%E6%9D%B0",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-058",
+      "rank": 58,
+      "qishuiTrackId": "7180230538060367873",
+      "title": "达尔文",
+      "artist": "林俊杰",
+      "album": "JJ的咖啡调调, Vol. 2",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 246023,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E8%BE%BE%E5%B0%94%E6%96%87%20%E6%9E%97%E4%BF%8A%E6%9D%B0",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-059",
+      "rank": 59,
+      "qishuiTrackId": "6913662976536872962",
+      "title": "你曾是少年",
+      "artist": "S.H.E",
+      "album": "你曾是少年",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 266651,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E4%BD%A0%E6%9B%BE%E6%98%AF%E5%B0%91%E5%B9%B4%20S.H.E",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-060",
+      "rank": 60,
+      "qishuiTrackId": "6732660337503373314",
+      "title": "爱情转移",
+      "artist": "陈奕迅",
+      "album": "认了吧",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 259987,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E7%88%B1%E6%83%85%E8%BD%AC%E7%A7%BB%20%E9%99%88%E5%A5%95%E8%BF%85",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-061",
+      "rank": 61,
+      "qishuiTrackId": "7541952482924922881",
+      "title": "离开我的依赖（王婕进行曲）",
+      "artist": "王婕",
+      "album": "离开我的依赖",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 254769,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E7%A6%BB%E5%BC%80%E6%88%91%E7%9A%84%E4%BE%9D%E8%B5%96%EF%BC%88%E7%8E%8B%E5%A9%95%E8%BF%9B%E8%A1%8C%E6%9B%B2%EF%BC%89%20%E7%8E%8B%E5%A9%95",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-062",
+      "rank": 62,
+      "qishuiTrackId": "7522693096511719467",
+      "title": "Symbiotic root system",
+      "artist": "Axel Reid",
+      "album": "Symbiotic root system",
+      "language": "en",
+      "genre": "Pop",
+      "styles": [
+        "pop",
+        "indie-pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 126920,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=Symbiotic%20root%20system%20Axel%20Reid",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-063",
+      "rank": 63,
+      "qishuiTrackId": "6941309261582452738",
+      "title": "Off My Face",
+      "artist": "Justin Bieber",
+      "album": "Justice",
+      "language": "en",
+      "genre": "Pop",
+      "styles": [
+        "pop",
+        "indie-pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 156468,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=Off%20My%20Face%20Justin%20Bieber",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-064",
+      "rank": 64,
+      "qishuiTrackId": "7272489579730421762",
+      "title": "Perfect",
+      "artist": "Leroy Sanchez",
+      "album": "Perfect",
+      "language": "en",
+      "genre": "Pop",
+      "styles": [
+        "pop",
+        "indie-pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 259262,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=Perfect%20Leroy%20Sanchez",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-065",
+      "rank": 65,
+      "qishuiTrackId": "7356654814037280784",
+      "title": "Please Please Please",
+      "artist": "Sabrina Carpenter",
+      "album": "Please Please Please",
+      "language": "en",
+      "genre": "Pop",
+      "styles": [
+        "pop",
+        "indie-pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 186365,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=Please%20Please%20Please%20Sabrina%20Carpenter",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-066",
+      "rank": 66,
+      "qishuiTrackId": "7118026883786082305",
+      "title": "Nonsense",
+      "artist": "Sabrina Carpenter",
+      "album": "emails i can't send",
+      "language": "en",
+      "genre": "Pop",
+      "styles": [
+        "pop",
+        "indie-pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 163648,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=Nonsense%20Sabrina%20Carpenter",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-067",
+      "rank": 67,
+      "qishuiTrackId": "6726058370156988417",
+      "title": "Cries In A Distance",
+      "artist": "林俊杰",
+      "album": "JJ陆",
+      "language": "en",
+      "genre": "Pop",
+      "styles": [
+        "pop",
+        "indie-pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 225013,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=Cries%20In%20A%20Distance%20%E6%9E%97%E4%BF%8A%E6%9D%B0",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-068",
+      "rank": 68,
+      "qishuiTrackId": "6718064383072667649",
+      "title": "On My Way",
+      "artist": "Alan Walker, Sabrina Carpenter, Farruko",
+      "album": "On My Way",
+      "language": "es",
+      "genre": "Pop",
+      "styles": [
+        "pop",
+        "indie-pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 193798,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=On%20My%20Way%20Alan%20Walker%20Sabrina%20Carpenter%20Farruko",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-069",
+      "rank": 69,
+      "qishuiTrackId": "7139797708688066562",
+      "title": "围墙",
+      "artist": "李玖哲",
+      "album": "想太多",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 199445,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%9B%B4%E5%A2%99%20%E6%9D%8E%E7%8E%96%E5%93%B2",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-070",
+      "rank": 70,
+      "qishuiTrackId": "7187843145579628546",
+      "title": "耿耿于怀",
+      "artist": "王笑文",
+      "album": "耿耿于怀",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 254108,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E8%80%BF%E8%80%BF%E4%BA%8E%E6%80%80%20%E7%8E%8B%E7%AC%91%E6%96%87",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-071",
+      "rank": 71,
+      "qishuiTrackId": "6704947100406253570",
+      "title": "遇见",
+      "artist": "孙燕姿",
+      "album": "Your Song 2006 新歌+精选",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 209760,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E9%81%87%E8%A7%81%20%E5%AD%99%E7%87%95%E5%A7%BF",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-072",
+      "rank": 72,
+      "qishuiTrackId": "7501889496616667186",
+      "title": "直到有另一个人（说唱版2025）",
+      "artist": "艾克Ake",
+      "album": "直到有另一个人（说唱版2025）",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 97,
+      "durationMs": 163062,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E7%9B%B4%E5%88%B0%E6%9C%89%E5%8F%A6%E4%B8%80%E4%B8%AA%E4%BA%BA%EF%BC%88%E8%AF%B4%E5%94%B1%E7%89%882025%EF%BC%89%20%E8%89%BE%E5%85%8BAke",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-073",
+      "rank": 73,
+      "qishuiTrackId": "7024586274992310273",
+      "title": "太阳",
+      "artist": "邱振哲",
+      "album": "太阳",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 262400,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%A4%AA%E9%98%B3%20%E9%82%B1%E6%8C%AF%E5%93%B2",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-074",
+      "rank": 74,
+      "qishuiTrackId": "7514516546745534503",
+      "title": "冬眠（live）",
+      "artist": "王赫野, 赵磊",
+      "album": "天赐的声音五季 第8期",
+      "language": "zh",
+      "genre": "Hip Hop/Rap",
+      "styles": [
+        "hip-hop",
+        "mandopop"
+      ],
+      "moods": [
+        "motion",
+        "fresh",
+        "playful"
+      ],
+      "energy": 74,
+      "familiarity": 96,
+      "durationMs": 223083,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%86%AC%E7%9C%A0%EF%BC%88live%EF%BC%89%20%E7%8E%8B%E8%B5%AB%E9%87%8E%20%E8%B5%B5%E7%A3%8A",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-075",
+      "rank": 75,
+      "qishuiTrackId": "6804666248140425217",
+      "title": "多远都要在一起 (Dub Mix)",
+      "artist": "G.E.M. 邓紫棋",
+      "album": "<25 LOOKS> EP",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 233561,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%A4%9A%E8%BF%9C%E9%83%BD%E8%A6%81%E5%9C%A8%E4%B8%80%E8%B5%B7%20(Dub%20Mix)%20G.E.M.%20%E9%82%93%E7%B4%AB%E6%A3%8B",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-076",
+      "rank": 76,
+      "qishuiTrackId": "7428181468608923649",
+      "title": "壁上观",
+      "artist": "鞠婧祎",
+      "album": "壁上观",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 221705,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%A3%81%E4%B8%8A%E8%A7%82%20%E9%9E%A0%E5%A9%A7%E7%A5%8E",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-077",
+      "rank": 77,
+      "qishuiTrackId": "6705053224400848898",
+      "title": "记得",
+      "artist": "方大同",
+      "album": "Timeless 可啦思刻",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 226587,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E8%AE%B0%E5%BE%97%20%E6%96%B9%E5%A4%A7%E5%90%8C",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-078",
+      "rank": 78,
+      "qishuiTrackId": "7130935067605469186",
+      "title": "他是…JJ林俊杰…Love-(江南、害怕、小酒窝（solo)、背对背拥抱、她说）",
+      "artist": "林俊杰",
+      "album": "他是…JJ林俊杰",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 222693,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E4%BB%96%E6%98%AF%E2%80%A6JJ%E6%9E%97%E4%BF%8A%E6%9D%B0%E2%80%A6Love-(%E6%B1%9F%E5%8D%97%E3%80%81%E5%AE%B3%E6%80%95%E3%80%81%E5%B0%8F%E9%85%92%E7%AA%9D%EF%BC%88solo)%E3%80%81%E8%83%8C%E5%AF%B9%E8%83%8C%E6%8B%A5%E6%8A%B1%E3%80%81%E5%A5%B9%E8%AF%B4%EF%BC%89%20%E6%9E%97%E4%BF%8A%E6%9D%B0",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-079",
+      "rank": 79,
+      "qishuiTrackId": "7029534797182306305",
+      "title": "At Least I Had You",
+      "artist": "林俊杰, Gentle Bones",
+      "album": "At Least I Had You",
+      "language": "en",
+      "genre": "Pop",
+      "styles": [
+        "pop",
+        "indie-pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 203006,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=At%20Least%20I%20Had%20You%20%E6%9E%97%E4%BF%8A%E6%9D%B0%20Gentle%20Bones",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-080",
+      "rank": 80,
+      "qishuiTrackId": "7384354348111972353",
+      "title": "Bleeding Love",
+      "artist": "七元",
+      "album": "Bleeding Love",
+      "language": "en",
+      "genre": "Pop",
+      "styles": [
+        "pop",
+        "indie-pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 145505,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=Bleeding%20Love%20%E4%B8%83%E5%85%83",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-081",
+      "rank": 81,
+      "qishuiTrackId": "6711175965919152130",
+      "title": "Yellow",
+      "artist": "Coldplay",
+      "album": "Parachutes",
+      "language": "en",
+      "genre": "Rock",
+      "styles": [
+        "rock",
+        "pop"
+      ],
+      "moods": [
+        "fresh",
+        "playful",
+        "warm"
+      ],
+      "energy": 76,
+      "familiarity": 96,
+      "durationMs": 266773,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=Yellow%20Coldplay",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-082",
+      "rank": 82,
+      "qishuiTrackId": "6704955862915483650",
+      "title": "Sweet but Psycho",
+      "artist": "Ava Max",
+      "album": "Sweet but Psycho",
+      "language": "en",
+      "genre": "Pop",
+      "styles": [
+        "pop",
+        "indie-pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 187436,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=Sweet%20but%20Psycho%20Ava%20Max",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-083",
+      "rank": 83,
+      "qishuiTrackId": "6716968951588325378",
+      "title": "Faded",
+      "artist": "Alan Walker",
+      "album": "Faded",
+      "language": "en",
+      "genre": "Electronic",
+      "styles": [
+        "electronic",
+        "dance-pop"
+      ],
+      "moods": [
+        "motion",
+        "fresh",
+        "playful"
+      ],
+      "energy": 80,
+      "familiarity": 96,
+      "durationMs": 212627,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=Faded%20Alan%20Walker",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-084",
+      "rank": 84,
+      "qishuiTrackId": "7400132808390789131",
+      "title": "PLAY",
+      "artist": "Alan Walker, K-391, Tungevaag, Mangoo",
+      "album": "PLAY",
+      "language": "en",
+      "genre": "Electronic",
+      "styles": [
+        "electronic",
+        "dance-pop"
+      ],
+      "moods": [
+        "motion",
+        "fresh",
+        "playful"
+      ],
+      "energy": 80,
+      "familiarity": 96,
+      "durationMs": 168020,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=PLAY%20Alan%20Walker%20K-391%20Tungevaag%20Mangoo",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-085",
+      "rank": 85,
+      "qishuiTrackId": "7179879214546421762",
+      "title": "You Are The Reason",
+      "artist": "林俊杰",
+      "album": "JJ的咖啡调调, Vol. 1",
+      "language": "en",
+      "genre": "Pop",
+      "styles": [
+        "pop",
+        "indie-pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 209150,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=You%20Are%20The%20Reason%20%E6%9E%97%E4%BF%8A%E6%9D%B0",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-086",
+      "rank": 86,
+      "qishuiTrackId": "7111934992522938370",
+      "title": "下一个天亮",
+      "artist": "颜人中",
+      "album": "月光、背影与海 ",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 250750,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E4%B8%8B%E4%B8%80%E4%B8%AA%E5%A4%A9%E4%BA%AE%20%E9%A2%9C%E4%BA%BA%E4%B8%AD",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-087",
+      "rank": 87,
+      "qishuiTrackId": "7180230511783053313",
+      "title": "落在生命里的光",
+      "artist": "林俊杰",
+      "album": "JJ的咖啡调调, Vol. 2",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 209011,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E8%90%BD%E5%9C%A8%E7%94%9F%E5%91%BD%E9%87%8C%E7%9A%84%E5%85%89%20%E6%9E%97%E4%BF%8A%E6%9D%B0",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-088",
+      "rank": 88,
+      "qishuiTrackId": "7179879194334070785",
+      "title": "恨幸福来过",
+      "artist": "林俊杰",
+      "album": "JJ的咖啡调调, Vol. 1",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 177702,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E6%81%A8%E5%B9%B8%E7%A6%8F%E6%9D%A5%E8%BF%87%20%E6%9E%97%E4%BF%8A%E6%9D%B0",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-089",
+      "rank": 89,
+      "qishuiTrackId": "6732886945837352961",
+      "title": "年轮",
+      "artist": "张碧晨",
+      "album": "《花千骨》OST",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 274547,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%B9%B4%E8%BD%AE%20%E5%BC%A0%E7%A2%A7%E6%99%A8",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-090",
+      "rank": 90,
+      "qishuiTrackId": "6726058088773715969",
+      "title": "加油",
+      "artist": "林俊杰, MC HotDog 热狗",
+      "album": "JJ林俊杰_100天",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 227640,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%8A%A0%E6%B2%B9%20%E6%9E%97%E4%BF%8A%E6%9D%B0%20MC%20HotDog%20%E7%83%AD%E7%8B%97",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-091",
+      "rank": 91,
+      "qishuiTrackId": "7314979719513819138",
+      "title": "冬眠·2023",
+      "artist": "阿YueYue, 刘兆宇",
+      "album": "冬眠·2023",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 191642,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%86%AC%E7%9C%A0%C2%B72023%20%E9%98%BFYueYue%20%E5%88%98%E5%85%86%E5%AE%87",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-092",
+      "rank": 92,
+      "qishuiTrackId": "6726058369783711745",
+      "title": "Always Online",
+      "artist": "林俊杰",
+      "album": "JJ陆",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 225013,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=Always%20Online%20%E6%9E%97%E4%BF%8A%E6%9D%B0",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-093",
+      "rank": 93,
+      "qishuiTrackId": "6835876016750086145",
+      "title": "简简单单",
+      "artist": "林俊杰",
+      "album": "编号89757",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 212036,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E7%AE%80%E7%AE%80%E5%8D%95%E5%8D%95%20%E6%9E%97%E4%BF%8A%E6%9D%B0",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-094",
+      "rank": 94,
+      "qishuiTrackId": "6849428353645021186",
+      "title": "Down",
+      "artist": "林俊杰",
+      "album": "曹操",
+      "language": "en",
+      "genre": "Pop",
+      "styles": [
+        "pop",
+        "indie-pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 165000,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=Down%20%E6%9E%97%E4%BF%8A%E6%9D%B0",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-095",
+      "rank": 95,
+      "qishuiTrackId": "7144257393931585537",
+      "title": "倒流时间",
+      "artist": "G.E.M. 邓紫棋",
+      "album": "倒流时间",
+      "language": "en",
+      "genre": "Pop",
+      "styles": [
+        "pop",
+        "indie-pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 188398,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%80%92%E6%B5%81%E6%97%B6%E9%97%B4%20G.E.M.%20%E9%82%93%E7%B4%AB%E6%A3%8B",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-096",
+      "rank": 96,
+      "qishuiTrackId": "6849428387581134850",
+      "title": "我知道（《比赛开始》片尾曲）",
+      "artist": "By2",
+      "album": "《比赛开始》影视原声",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 245952,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E6%88%91%E7%9F%A5%E9%81%93%EF%BC%88%E3%80%8A%E6%AF%94%E8%B5%9B%E5%BC%80%E5%A7%8B%E3%80%8B%E7%89%87%E5%B0%BE%E6%9B%B2%EF%BC%89%20By2",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-097",
+      "rank": 97,
+      "qishuiTrackId": "6792812867641935874",
+      "title": "我的秘密",
+      "artist": "G.E.M. 邓紫棋",
+      "album": "My Secret",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 250175,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E6%88%91%E7%9A%84%E7%A7%98%E5%AF%86%20G.E.M.%20%E9%82%93%E7%B4%AB%E6%A3%8B",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-098",
+      "rank": 98,
+      "qishuiTrackId": "7091448346069436417",
+      "title": "Tek It (Sped Up)",
+      "artist": "Cafuné",
+      "album": "Tek It (I Watch the Moon)",
+      "language": "en",
+      "genre": "Pop",
+      "styles": [
+        "pop",
+        "indie-pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 166859,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=Tek%20It%20(Sped%20Up)%20Cafun%C3%A9",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-099",
+      "rank": 99,
+      "qishuiTrackId": "6849428353850542082",
+      "title": "你要的不是我",
+      "artist": "林俊杰",
+      "album": "曹操",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 251037,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E4%BD%A0%E8%A6%81%E7%9A%84%E4%B8%8D%E6%98%AF%E6%88%91%20%E6%9E%97%E4%BF%8A%E6%9D%B0",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-100",
+      "rank": 100,
+      "qishuiTrackId": "6849376781598738434",
+      "title": "忘记",
+      "artist": "林俊杰",
+      "album": "忘记",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 237714,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%BF%98%E8%AE%B0%20%E6%9E%97%E4%BF%8A%E6%9D%B0",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-101",
+      "rank": 101,
+      "qishuiTrackId": "6849428415439702017",
+      "title": "我很想爱他",
+      "artist": "林俊杰",
+      "album": "她说 概念自选辑",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 261380,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E6%88%91%E5%BE%88%E6%83%B3%E7%88%B1%E4%BB%96%20%E6%9E%97%E4%BF%8A%E6%9D%B0",
+      "playable": true
+    },
+    {
+      "id": "qishui-familiar-102",
+      "rank": 102,
+      "qishuiTrackId": "6849428416861571073",
+      "title": "当你",
+      "artist": "林俊杰",
+      "album": "她说 概念自选辑",
+      "language": "zh",
+      "genre": "Pop",
+      "styles": [
+        "mandopop",
+        "pop"
+      ],
+      "moods": [
+        "city",
+        "warm",
+        "soft"
+      ],
+      "energy": 60,
+      "familiarity": 96,
+      "durationMs": 251324,
+      "source": "qishui-familiar",
+      "streamUrl": "",
+      "externalUrl": "https://music.apple.com/search?term=%E5%BD%93%E4%BD%A0%20%E6%9E%97%E4%BF%8A%E6%9D%B0",
+      "playable": true
+    }
+  ]
+}

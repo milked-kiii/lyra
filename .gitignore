@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+
+# Netease CLI device credentials (accidental Windows-path artifact)
+C:\\Users\\*
+netease_mcp_device.json
+*/.netease_mcp_device.json
+
+# Playwright
+playwright-report/
+test-results/
+
+# Misc
+*.local
